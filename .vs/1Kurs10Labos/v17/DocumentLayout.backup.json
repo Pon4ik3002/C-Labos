@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\1Kurs10Labos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA703279-C0FE-49ED-BC51-F2150F6C6C6F}|1Kurs10Labos\\1Kurs10Labos.vcxproj|C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\1Kurs10Labos.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EA703279-C0FE-49ED-BC51-F2150F6C6C6F}|1Kurs10Labos\\1Kurs10Labos.vcxproj|solutionrelative:1Kurs10Labos\\1Kurs10Labos.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA703279-C0FE-49ED-BC51-F2150F6C6C6F}|1Kurs10Labos\\1Kurs10Labos.vcxproj|C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\file_work.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EA703279-C0FE-49ED-BC51-F2150F6C6C6F}|1Kurs10Labos\\1Kurs10Labos.vcxproj|solutionrelative:1Kurs10Labos\\file_work.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA703279-C0FE-49ED-BC51-F2150F6C6C6F}|1Kurs10Labos\\1Kurs10Labos.vcxproj|C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\Time.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EA703279-C0FE-49ED-BC51-F2150F6C6C6F}|1Kurs10Labos\\1Kurs10Labos.vcxproj|solutionrelative:1Kurs10Labos\\Time.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA703279-C0FE-49ED-BC51-F2150F6C6C6F}|1Kurs10Labos\\1Kurs10Labos.vcxproj|C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\Time.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EA703279-C0FE-49ED-BC51-F2150F6C6C6F}|1Kurs10Labos\\1Kurs10Labos.vcxproj|solutionrelative:1Kurs10Labos\\Time.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "file_work.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\file_work.h",
+              "RelativeDocumentMoniker": "1Kurs10Labos\\file_work.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\file_work.h",
+              "RelativeToolTip": "1Kurs10Labos\\file_work.h",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAABQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T15:57:05.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Time.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\Time.h",
+              "RelativeDocumentMoniker": "1Kurs10Labos\\Time.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\Time.h",
+              "RelativeToolTip": "1Kurs10Labos\\Time.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T15:06:04.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Time.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\Time.cpp",
+              "RelativeDocumentMoniker": "1Kurs10Labos\\Time.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\Time.cpp",
+              "RelativeToolTip": "1Kurs10Labos\\Time.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T15:13:43.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "1Kurs10Labos.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\1Kurs10Labos.cpp",
+              "RelativeDocumentMoniker": "1Kurs10Labos\\1Kurs10Labos.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\1Kurs10Labos\\1Kurs10Labos\\1Kurs10Labos.cpp*",
+              "RelativeToolTip": "1Kurs10Labos\\1Kurs10Labos.cpp*",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAE4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T15:03:37.95Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 132,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{320fd13f-632f-4b16-9527-a1adfe555f6c}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
