@@ -1,0 +1,4 @@
+﻿  Zadacha2.cpp
+C:\Users\user\source\repos\1kurs11labos\Zadacha2\Zadacha2.cpp(14,25): warning C4267: аргумент: преобразование из "size_t" в "const int"; возможна потеря данных
+C:\Users\user\source\repos\1kurs11labos\Zadacha2\Zadacha2.cpp(72,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Zadacha2.vcxproj -> C:\Users\user\source\repos\1kurs11labos\x64\Debug\Zadacha2.exe

@@ -1,0 +1,30 @@
+﻿  Time.cpp
+  Zadacha5.cpp
+  Создание кода...
+C:\Users\user\source\repos\1kurs11labos\Zadacha5\Zadacha5.cpp(17,25): warning C4267: аргумент: преобразование из "size_t" в "const int"; возможна потеря данных
+C:\Users\user\source\repos\1kurs11labos\Zadacha5\Zadacha5.cpp(75,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+C:\Users\user\source\repos\1kurs11labos\Zadacha5\Vector.h(30,8): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "Zadacha5.cpp")
+      C:\Users\user\source\repos\1kurs11labos\Zadacha5\Vector.h(30,8):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\user\source\repos\1kurs11labos\Zadacha5\Zadacha5.cpp(79,21):
+          выполняется компиляция ссылки на экземпляр класс шаблон функции "Vector<Time>"
+          C:\Users\user\source\repos\1kurs11labos\Zadacha5\Vector.h(26,1):
+          во время компиляции функции-члена класс шаблон "T Vector<T>::Srednee(void)"
+          with
+          [
+              T=Time
+          ]
+              C:\Users\user\source\repos\1kurs11labos\Zadacha5\Zadacha5.cpp(88,16):
+              см. первую ссылку на "Vector<Time>::Srednee" в "main"
+  
+C:\Users\user\source\repos\1kurs11labos\Zadacha5\Vector.h(92,14): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "Zadacha5.cpp")
+      C:\Users\user\source\repos\1kurs11labos\Zadacha5\Vector.h(92,14):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\user\source\repos\1kurs11labos\Zadacha5\Vector.h(85,1):
+          во время компиляции функции-члена класс шаблон "Vector<Time>::Vector(int)"
+              C:\Users\user\source\repos\1kurs11labos\Zadacha5\Zadacha5.cpp(79,24):
+              см. первую ссылку на "Vector<Time>::Vector" в "main"
+  
+  Zadacha5.vcxproj -> C:\Users\user\source\repos\1kurs11labos\x64\Debug\Zadacha5.exe
