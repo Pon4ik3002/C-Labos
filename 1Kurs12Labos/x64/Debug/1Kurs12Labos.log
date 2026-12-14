@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\user\source\repos\1Kurs12Labos\1Kurs12Labos\main.cpp(93,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  1Kurs12Labos.vcxproj -> C:\Users\user\source\repos\1Kurs12Labos\x64\Debug\1Kurs12Labos.exe
