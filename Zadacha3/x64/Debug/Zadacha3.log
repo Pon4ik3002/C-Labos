@@ -1,0 +1,31 @@
+﻿  Contiener.cpp
+  main.cpp
+C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\main.cpp(17,25): warning C4267: аргумент: преобразование из "size_t" в "const int"; возможна потеря данных
+C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\main.cpp(75,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\Contiener.h(29,8): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "main.cpp")
+      C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\Contiener.h(29,8):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\main.cpp(79,24):
+          выполняется компиляция ссылки на экземпляр класс шаблон функции "Contiener<Time>"
+          C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\Contiener.h(25,1):
+          во время компиляции функции-члена класс шаблон "T Contiener<T>::Srednee(void)"
+          with
+          [
+              T=Time
+          ]
+              C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\main.cpp(88,16):
+              см. первую ссылку на "Contiener<Time>::Srednee" в "main"
+  
+C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\Contiener.h(91,14): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "main.cpp")
+      C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\Contiener.h(91,14):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\Contiener.h(84,1):
+          во время компиляции функции-члена класс шаблон "Contiener<Time>::Contiener(int)"
+              C:\Users\user\source\repos\1Kurs12Labos\Zadacha3\main.cpp(79,27):
+              см. первую ссылку на "Contiener<Time>::Contiener" в "main"
+  
+  Time.cpp
+  Создание кода...
+  Zadacha3.vcxproj -> C:\Users\user\source\repos\1Kurs12Labos\x64\Debug\Zadacha3.exe
