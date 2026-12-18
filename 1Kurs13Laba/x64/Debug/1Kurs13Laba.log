@@ -1,0 +1,6 @@
+﻿  1Kurs13Laba.cpp
+C:\Users\user\source\repos\1Kurs13Laba\1Kurs13Laba\1Kurs13Laba.cpp(19,25): warning C4267: аргумент: преобразование из "size_t" в "const int"; возможна потеря данных
+C:\Users\user\source\repos\1Kurs13Laba\1Kurs13Laba\1Kurs13Laba.cpp(105,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Time.cpp
+  Создание кода...
+  1Kurs13Laba.vcxproj -> C:\Users\user\source\repos\1Kurs13Laba\x64\Debug\1Kurs13Laba.exe
